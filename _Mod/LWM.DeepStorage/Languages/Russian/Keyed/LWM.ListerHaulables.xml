@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <LWMDSListerHaulablesTick>Оптимизировать список предметов для переноса (экспериментально)</LWMDSListerHaulablesTick>
+  <LWMDSListerHaulablesTickDesc>Выполнять ListerHaulablesTick раз в 250 тактов вместо каждого такта, что значительно повышает производительность. Если за это время произойдёт неучтённое изменение, возможна ошибка.</LWMDSListerHaulablesTickDesc>
+</LanguageData>
